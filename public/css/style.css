@@ -500,6 +500,20 @@ header#home h1 {
 .agenda-link:hover { opacity: 1; color: var(--white) !important; }
 
 /* ── Agenda: add-to-calendar ─────────────────────────────── */
+.agenda-subscribe {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: 2.5rem;
+}
+
+.agenda-subscribe-label {
+    font-size: 0.85rem;
+    color: var(--beige-dark);
+    opacity: 0.75;
+}
+
 .cal-picker { position: relative; display: inline-block; }
 
 .cal-btn {
@@ -509,6 +523,7 @@ header#home h1 {
     background: rgba(255, 255, 255, 0.14);
     border: 1.5px solid rgba(255, 255, 255, 0.32);
     color: var(--white);
+    text-decoration: none;
     font-family: var(--font-sans);
     font-size: 0.82rem;
     font-weight: 600;

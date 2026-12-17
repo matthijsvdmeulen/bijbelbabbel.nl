@@ -1,0 +1,105 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Bijbelbabbel Noordwijk//NL
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Bijbelbabbel Noordwijk
+X-WR-TIMEZONE:Europe/Amsterdam
+X-PUBLISHED-TTL:PT24H
+BEGIN:VEVENT
+UID:20260616-bijbelbabbel@bijbelbabbel.nl
+DTSTART:20260616T173000Z
+DTEND:20260616T193000Z
+SUMMARY:Bijbelbabbel
+DESCRIPTION:Bijbelkring onder leiding van dominee Axel Wicke.
+LOCATION:GJV Zolder\, De Vinkenhof\, Achterzeeweg 1\, 2201 EM Noordwijk
+END:VEVENT
+BEGIN:VEVENT
+UID:20260716-bijbelbabbel@bijbelbabbel.nl
+DTSTART:20260716T173000Z
+DTEND:20260716T193000Z
+SUMMARY:Bijbelbabbel
+DESCRIPTION:Bijbelkring onder leiding van dominee Axel Wicke.
+LOCATION:GJV Zolder\, De Vinkenhof\, Achterzeeweg 1\, 2201 EM Noordwijk
+END:VEVENT
+BEGIN:VEVENT
+UID:20260730-bijbelbabbel@bijbelbabbel.nl
+DTSTART:20260730T173000Z
+DTEND:20260730T193000Z
+SUMMARY:Bijbelbabbel
+DESCRIPTION:Bijbelkring onder leiding van dominee Axel Wicke.
+LOCATION:GJV Zolder\, De Vinkenhof\, Achterzeeweg 1\, 2201 EM Noordwijk
+END:VEVENT
+BEGIN:VEVENT
+UID:20260820-bijbelbabbel@bijbelbabbel.nl
+DTSTART:20260820T173000Z
+DTEND:20260820T193000Z
+SUMMARY:Bijbelbabbel
+DESCRIPTION:Bijbelkring onder leiding van dominee Axel Wicke.
+LOCATION:GJV Zolder\, De Vinkenhof\, Achterzeeweg 1\, 2201 EM Noordwijk
+END:VEVENT
+BEGIN:VEVENT
+UID:20260903-bijbelbabbel@bijbelbabbel.nl
+DTSTART:20260903T173000Z
+DTEND:20260903T193000Z
+SUMMARY:Bijbelbabbel
+DESCRIPTION:Bijbelkring onder leiding van dominee Axel Wicke.
+LOCATION:GJV Zolder\, De Vinkenhof\, Achterzeeweg 1\, 2201 EM Noordwijk
+END:VEVENT
+BEGIN:VEVENT
+UID:20260917-bijbelbabbel@bijbelbabbel.nl
+DTSTART:20260917T173000Z
+DTEND:20260917T193000Z
+SUMMARY:Bijbelbabbel
+DESCRIPTION:Bijbelkring onder leiding van dominee Axel Wicke.
+LOCATION:GJV Zolder\, De Vinkenhof\, Achterzeeweg 1\, 2201 EM Noordwijk
+END:VEVENT
+BEGIN:VEVENT
+UID:20261001-bijbelbabbel@bijbelbabbel.nl
+DTSTART:20261001T173000Z
+DTEND:20261001T193000Z
+SUMMARY:Bijbelbabbel
+DESCRIPTION:Bijbelkring onder leiding van dominee Axel Wicke.
+LOCATION:GJV Zolder\, De Vinkenhof\, Achterzeeweg 1\, 2201 EM Noordwijk
+END:VEVENT
+BEGIN:VEVENT
+UID:20261015-bijbelbabbel@bijbelbabbel.nl
+DTSTART:20261015T173000Z
+DTEND:20261015T193000Z
+SUMMARY:Bijbelbabbel
+DESCRIPTION:Bijbelkring onder leiding van dominee Axel Wicke.
+LOCATION:GJV Zolder\, De Vinkenhof\, Achterzeeweg 1\, 2201 EM Noordwijk
+END:VEVENT
+BEGIN:VEVENT
+UID:20261029-bijbelbabbel@bijbelbabbel.nl
+DTSTART:20261029T173000Z
+DTEND:20261029T193000Z
+SUMMARY:Bijbelbabbel
+DESCRIPTION:Bijbelkring onder leiding van dominee Axel Wicke.
+LOCATION:GJV Zolder\, De Vinkenhof\, Achterzeeweg 1\, 2201 EM Noordwijk
+END:VEVENT
+BEGIN:VEVENT
+UID:20261119-bijbelbabbel@bijbelbabbel.nl
+DTSTART:20261119T173000Z
+DTEND:20261119T193000Z
+SUMMARY:Bijbelbabbel
+DESCRIPTION:Bijbelkring onder leiding van dominee Axel Wicke.
+LOCATION:GJV Zolder\, De Vinkenhof\, Achterzeeweg 1\, 2201 EM Noordwijk
+END:VEVENT
+BEGIN:VEVENT
+UID:20270107-bijbelbabbel@bijbelbabbel.nl
+DTSTART:20270107T173000Z
+DTEND:20270107T193000Z
+SUMMARY:Bijbelbabbel
+DESCRIPTION:Bijbelkring onder leiding van dominee Axel Wicke.
+LOCATION:GJV Zolder\, De Vinkenhof\, Achterzeeweg 1\, 2201 EM Noordwijk
+END:VEVENT
+BEGIN:VEVENT
+UID:20270128-bijbelbabbel@bijbelbabbel.nl
+DTSTART:20270128T173000Z
+DTEND:20270128T193000Z
+SUMMARY:Bijbelbabbel
+DESCRIPTION:Bijbelkring onder leiding van dominee Axel Wicke.
+LOCATION:GJV Zolder\, De Vinkenhof\, Achterzeeweg 1\, 2201 EM Noordwijk
+END:VEVENT
+END:VCALENDAR
